@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab 04 - SQLite &amp; Room</string>
+    <string name="main_title">HỆ THỐNG BÀI THỰC HÀNH LAB 04</string>
+    <string name="main_subtitle">Quản lý CSDL SQLite &amp; Room Database</string>
+
+    <!-- Bai 1 -->
+    <string name="title_bai1">Bài 1: Quản lý Contact (SQLite)</string>
+    <string name="desc_bai1">Phần 1 mục 2.2 - SQLiteOpenHelper &amp; ListView</string>
+
+    <!-- Bai 2 -->
+    <string name="title_bai2">Bài 2: Quản lý Sinh viên (SQLite)</string>
+    <string name="desc_bai2">Phần 1 mục 2.3 - SQLite &amp; RecyclerView nâng cao</string>
+
+    <!-- Bai 3 -->
+    <string name="title_bai3">Bài 3: QLSV CardView (SQLite)</string>
+    <string name="desc_bai3">Phần 3 - CardView, RecyclerView &amp; Chi tiết SV</string>
+
+    <!-- Bai 4 -->
+    <string name="title_bai4">Bài 4: Room Database (Java)</string>
+    <string name="desc_bai4">Phần 4 - Room Entity, DAO, LiveData &amp; Executors</string>
+
+    <!-- Common UI Strings -->
+    <string name="btn_add">Thêm mới</string>
+    <string name="btn_save">Lưu</string>
+    <string name="btn_cancel">Hủy</string>
+    <string name="btn_delete">Xóa</string>
+    <string name="btn_edit">Sửa</string>
+    <string name="btn_back">Quay lại</string>
+    <string name="search_hint">Tìm kiếm&#8230;</string>
+</resources>

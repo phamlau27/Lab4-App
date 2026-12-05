@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Theme Colors -->
+    <color name="primary">#1E88E5</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="accent">#FF4081</color>
+    <color name="background_light">#F5F7FA</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Card Colors for Main Menu & Exercises -->
+    <color name="color_bai1">#3F51B5</color>
+    <color name="color_bai2">#009688</color>
+    <color name="color_bai3">#E91E63</color>
+    <color name="color_bai4">#673AB7</color>
+
+    <!-- Secondary Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="divider">#BDBDBD</color>
+    <color name="avatar_bg">#E0E0E0</color>
+    <color name="chip_bg">#E8EAF6</color>
+    <color name="chip_text">#3F51B5</color>
+    <color name="delete_red">#D32F2F</color>
+    <color name="edit_blue">#1976D2</color>
+</resources>
